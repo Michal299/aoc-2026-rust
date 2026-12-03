@@ -1,4 +1,4 @@
-use std::{collections::HashMap, fs, iter::Map};
+use std::{collections::HashMap, fs};
 
 fn main() {
     let input = fs::read_to_string("input/day01.txt").expect("read input");
